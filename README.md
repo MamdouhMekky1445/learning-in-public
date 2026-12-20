@@ -22,6 +22,7 @@ December  [█████░░░░░░░░░░░░░░░]  23%
 
 | Date | Item | Provider | Track | Notes |
 |------|------|----------|-------|-------|
+| 2026-12-20 | Claude 101 (badge, [verify](https://academy.claude.com/verify/6f2ffc709a48395a75e0bde9b1219030)) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/claude-101/README.md) |
 | 2026-12-12 | AI Fluency: Framework and Foundations (badge) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/ai-fluency/README.md) |
 | 2026-12 | Python course, Lesson 1 | Kaggle Learn | Data Engineering | [December log](logs/2026-12.md) |
 
