@@ -2,7 +2,7 @@
 
 My 2027 journey to Senior Data Engineer: courses, projects and monthly progress, all in public.
 
-I work as a Data & BI Engineer in Egypt. Over 13 months (December 2026 to December 2027) I'm following a 470-hour plan across four tracks:
+I work as a Data & BI Engineer in Egypt. Over 13 months (December 2026 to December 2027) I'm following a 491-hour plan across four tracks:
 
 - **Data Engineering**: SQL, Python, ETL/ELT pipelines, data modelling
 - **Cloud Engineering**: cloud data platforms and services
@@ -11,12 +11,14 @@ I work as a Data & BI Engineer in Egypt. Over 13 months (December 2026 to Decemb
 
 ## Progress
 
-**Overall:** 1.2% of the 470-hour plan &nbsp;·&nbsp; **December 2026:** 23% complete
+**As of 20 Dec 2026:** 8.2 of 491 planned hours done
 
 ```
-Overall   [░░░░░░░░░░░░░░░░░░░░]   1.2%
-December  [█████░░░░░░░░░░░░░░░]  23%
+Overall   [░░░░░░░░░░░░░░░░░░░░]   1.7%   (8.2 of 491 hours)
+December  [█████░░░░░░░░░░░░░░░]  26%     (8.2 of 31 hours)
 ```
+
+Progress is measured in planned study hours: each finished lesson, course or video hour adds its estimated hours.
 
 ### Completed
 
@@ -26,9 +28,11 @@ December  [█████░░░░░░░░░░░░░░░]  23%
 | 2026-12-12 | AI Fluency: Framework and Foundations (badge) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/ai-fluency/README.md) |
 | 2026-12 | Python course, Lesson 1 | Kaggle Learn | Data Engineering | [December log](logs/2026-12.md) |
 
-### In progress
+### Up next (December)
 
-- Kaggle Learn: Python (Lesson 1 of 7 done)
+- Anthropic: Claude Code 101
+- Anthropic: Introduction to Model Context Protocol
+- AWS Data Engineer course, first part
 
 ## Monthly logs
 
