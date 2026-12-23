@@ -11,11 +11,11 @@ I work as a Data & BI Engineer in Egypt. Over 13 months (December 2026 to Decemb
 
 ## Progress
 
-**As of 20 Dec 2026:** 8.2 of 491 planned hours done
+**As of 23 Dec 2026:** 9.9 of 491 planned hours done
 
 ```
-Overall   [░░░░░░░░░░░░░░░░░░░░]   1.7%   (8.2 of 491 hours)
-December  [█████░░░░░░░░░░░░░░░]  26%     (8.2 of 31 hours)
+Overall   [░░░░░░░░░░░░░░░░░░░░]   2.0%   (9.9 of 491 hours)
+December  [██████░░░░░░░░░░░░░░]  32%     (9.9 of 31 hours)
 ```
 
 Progress is measured in planned study hours: each finished lesson, course or video hour adds its estimated hours.
@@ -24,6 +24,7 @@ Progress is measured in planned study hours: each finished lesson, course or vid
 
 | Date | Item | Provider | Track | Notes |
 |------|------|----------|-------|-------|
+| 2026-12-23 | AWS Data Engineer course: Sections 1–2 (1 h 40 min) | Udemy | Cloud / Data Engineering | [Notes and SQL practice](notes/aws-data-engineer/README.md) |
 | 2026-12-20 | Claude 101 (badge, [verify](https://academy.claude.com/verify/6f2ffc709a48395a75e0bde9b1219030)) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/claude-101/README.md) |
 | 2026-12-12 | AI Fluency: Framework and Foundations (badge) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/ai-fluency/README.md) |
 | 2026-12 | Python course, Lesson 1 | Kaggle Learn | Data Engineering | [December log](logs/2026-12.md) |
@@ -32,7 +33,7 @@ Progress is measured in planned study hours: each finished lesson, course or vid
 
 - Anthropic: Claude Code 101
 - Anthropic: Introduction to Model Context Protocol
-- AWS Data Engineer course, first part
+- AWS Data Engineer course: Section 3 onward
 
 ## Monthly logs
 
