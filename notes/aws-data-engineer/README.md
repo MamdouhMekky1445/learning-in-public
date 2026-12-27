@@ -1,7 +1,7 @@
 # AWS Certified Data Engineer – Associate (Udemy course)
 
 - **Course:** AWS Certified Data Engineer Associate 2027 – Hands On! (Udemy)
-- **Goal:** prepare for the AWS Certified Data Engineer – Associate (DEA-C01) exam, planned for February 2027
+- **Goal:** prepare for the AWS Certified Data Engineer – Associate (DEA-C01) exam, planned for mid-2027
 - **Track:** Cloud Engineering / Data Engineering
 
 ## Progress
