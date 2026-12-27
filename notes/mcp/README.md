@@ -1,6 +1,8 @@
 # What is MCP? Explained from zero
 
-Slides I made after completing [Introduction to Model Context Protocol](https://academy.claude.com) on Anthropic's Claude Academy (December 27, 2026). They need no previous experience.
+Slides I made after completing Introduction to Model Context Protocol on Anthropic's Claude Academy (December 27, 2026). They need no previous experience.
+
+- **Credential:** [Course completion badge](https://academy.claude.com/verify/e060da698fcac5997b55854c80fc4935) (ID `e060da698fcac5997b55854c80fc4935`)
 
 | Language | Slides |
 |----------|--------|
