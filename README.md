@@ -27,7 +27,7 @@ Progress is measured in planned study hours: each finished lesson, course or vid
 | 2026-12-27 | Introduction to Model Context Protocol (badge, [verify](https://academy.claude.com/verify/e060da698fcac5997b55854c80fc4935)) | Anthropic Claude Academy | AI Engineering | [My MCP slides (English and Arabic)](notes/mcp/README.md) |
 | 2026-12-23 | AWS Data Engineer course: Sections 1–2 (1 h 40 min) | Udemy | Cloud / Data Engineering | [Notes and SQL practice](notes/aws-data-engineer/README.md) |
 | 2026-12-20 | Claude 101 (badge, [verify](https://academy.claude.com/verify/6f2ffc709a48395a75e0bde9b1219030)) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/claude-101/README.md) |
-| 2026-12-12 | AI Fluency: Framework and Foundations (badge) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/ai-fluency/README.md) |
+| 2026-12-12 | AI Fluency: Framework and Foundations (badge, [verify](https://academy.claude.com/verify/f07f9d75a86cbb9430fc3972deba5bfb)) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/ai-fluency/README.md) |
 | 2026-12 | Python course, Lesson 1 | Kaggle Learn | Data Engineering | [December log](logs/2026-12.md) |
 
 ### Up next

@@ -2,7 +2,7 @@
 
 - **Provider:** Anthropic Claude Academy
 - **Completed:** 12 December 2026
-- **Credential:** Course completion badge
+- **Credential:** [Course completion badge](https://academy.claude.com/verify/f07f9d75a86cbb9430fc3972deba5bfb) (ID `f07f9d75a86cbb9430fc3972deba5bfb`)
 - **Track:** AI Engineering
 
 ## Key idea: the 4D framework
