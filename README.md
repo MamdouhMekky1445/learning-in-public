@@ -24,6 +24,7 @@ Progress is measured in planned study hours: each finished lesson, course or vid
 
 | Date | Item | Provider | Track | Notes |
 |------|------|----------|-------|-------|
+| 2027-01-02 | Analytics Engineering for Beginners (certificate, [verify](https://ude.my/UC-5009086a-4f5c-49cc-805a-571035890e63)) | Udemy (Maven Analytics) | Data / BI Engineering | [Notes and certificate](notes/analytics-engineering/README.md) |
 | 2026-12-27 | Introduction to Model Context Protocol (badge, [verify](https://academy.claude.com/verify/e060da698fcac5997b55854c80fc4935)) | Anthropic Claude Academy | AI Engineering | [My MCP slides (English and Arabic)](notes/mcp/README.md) |
 | 2026-12-23 | AWS Data Engineer course: Sections 1–2 (1 h 40 min) | Udemy | Cloud / Data Engineering | [Notes and SQL practice](notes/aws-data-engineer/README.md) |
 | 2026-12-20 | Claude 101 (badge, [verify](https://academy.claude.com/verify/6f2ffc709a48395a75e0bde9b1219030)) | Anthropic Claude Academy | AI Engineering | [Takeaways](notes/claude-101/README.md) |
@@ -33,10 +34,12 @@ Progress is measured in planned study hours: each finished lesson, course or vid
 ### Up next
 
 - AWS Data Engineer course: Section 3 (at lecture 2 of 41)
+- Analytics engineering path: Data Modeling for Analytics Engineering, Snowflake for Beginners, dbt for Beginners
 - January 2027: Google Apps Script, Data Engineering Zoomcamp, Airflow crash course, more Claude Academy badges
 
 ## Monthly logs
 
+- [January 2027](logs/2027-01.md)
 - [December 2026](logs/2026-12.md)
 
 ## Repository layout
